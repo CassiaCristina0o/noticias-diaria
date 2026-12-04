@@ -1,13 +1,5 @@
 [
   {
-    "quando": "2026-11-03 17:36:41",
-    "status": "OK",
-    "etapa": null,
-    "detalhe": "Como um piloto de 20 anos, em sua segunda temporada na F1, fez história como o mais jovem campeão do esporte",
-    "link": "https://www.bbc.com/portuguese/articles/cr78pgwy7weno?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6698/live/f3d07d40-d654-11f1-93e1-3b657b665bcf.jpg"
-  },
-  {
     "quando": "2026-11-04 17:54:50",
     "status": "OK",
     "etapa": null,
@@ -266,5 +258,14 @@
     "link": "https://www.bbc.com/portuguese/articles/cw3dg10er42lo?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe96/live/74d0a900-e8c1-11f1-ac76-db9e97f93d67.jpg",
     "publicar_em": "2026-12-04T08:00:00-03:00"
+  },
+  {
+    "quando": "2026-12-04 15:17:58",
+    "status": "OK",
+    "etapa": null,
+    "detalhe": "'Faltam superlativos para descrevê-lo': o fenômeno El Niño de 2026 torna-se o mais forte já registrado, segundo a ONU",
+    "link": "https://www.bbc.com/portuguese/articles/c5x2wgnlyl4ko?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2c1/live/f7b6f5c0-ee3b-11f1-83a2-e1dbe21ba024.jpg",
+    "publicar_em": "2026-12-05T08:00:00-03:00"
   }
 ]
