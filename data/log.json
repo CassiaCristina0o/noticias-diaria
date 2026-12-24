@@ -1,14 +1,5 @@
 [
   {
-    "quando": "2026-11-23 18:38:30",
-    "status": "OK",
-    "etapa": null,
-    "detalhe": "A tempestade perfeita (dentro e fora do Brasil) que faz preço do dólar chegar a R$ 6",
-    "link": "https://www.bbc.com/portuguese/articles/cwm253lr95zjo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/79dc/live/ed3d37e0-e778-11f1-8f1d-19326d289ceb.jpg",
-    "publicar_em": "2026-11-24T08:00:00-03:00"
-  },
-  {
     "quando": "2026-11-24 17:19:12",
     "status": "OK",
     "etapa": null,
@@ -268,5 +259,14 @@
     "link": "https://www.bbc.com/portuguese/articles/cmrrg4gngql4o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e198/live/623437e0-f81f-11f1-9f7a-03bb940717d2.jpg",
     "publicar_em": "2026-12-24T08:00:00-03:00"
+  },
+  {
+    "quando": "2026-12-24 13:48:19",
+    "status": "OK",
+    "etapa": null,
+    "detalhe": "Gruta onde Jesus teria nascido passa por primeira reforma em 600 anos",
+    "link": "https://www.bbc.com/portuguese/articles/cv2ddln03y80o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/10c4/live/afd181a0-fd75-11f1-bba7-8df62552dfa9.jpg",
+    "publicar_em": "2026-12-25T08:00:00-03:00"
   }
 ]
