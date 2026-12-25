@@ -1,13 +1,5 @@
 [
   {
-    "publicar_em": "2026-12-23T08:00:00-03:00",
-    "buscada_em": "2026-12-22T14:09:21-03:00",
-    "titulo": "'Por que escolhi passar o Natal sozinha'",
-    "link": "https://www.bbc.com/portuguese/articles/c6kggn12nr39o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/251e/live/01447d90-ef1a-11f1-be7b-cbbb60768047.jpg",
-    "fonte": "BBC News Brasil"
-  },
-  {
     "publicar_em": "2026-12-24T08:00:00-03:00",
     "buscada_em": "2026-12-23T13:50:13-03:00",
     "titulo": "Brasil vai aumentar licença-paternidade, mas segue longe de países com igualdade entre homens e mulheres",
@@ -21,6 +13,14 @@
     "titulo": "Gruta onde Jesus teria nascido passa por primeira reforma em 600 anos",
     "link": "https://www.bbc.com/portuguese/articles/cv2ddln03y80o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/10c4/live/afd181a0-fd75-11f1-bba7-8df62552dfa9.jpg",
+    "fonte": "BBC News Brasil"
+  },
+  {
+    "publicar_em": "2026-12-26T08:00:00-03:00",
+    "buscada_em": "2026-12-25T13:48:36-03:00",
+    "titulo": "As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido'",
+    "link": "https://www.bbc.com/portuguese/articles/cqy4j48jgy0yo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f55/live/5ddfeb20-fb4f-11f1-a65a-110f865d5ef2.jpg",
     "fonte": "BBC News Brasil"
   }
 ]

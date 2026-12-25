@@ -1,14 +1,5 @@
 [
   {
-    "quando": "2026-11-24 17:19:12",
-    "status": "OK",
-    "etapa": null,
-    "detalhe": "Papa Francisco afirma em diário que teria visto o Diabo três vezes e as 'portas do inferno'",
-    "link": "https://www.bbc.com/portuguese/articles/cjy5xw4egqp6o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6bfc/live/e3f9d920-e7f2-11f1-ab60-79086b6495b8.jpg",
-    "publicar_em": "2026-11-25T08:00:00-03:00"
-  },
-  {
     "quando": "2026-11-25 16:32:53",
     "status": "OK",
     "etapa": null,
@@ -268,5 +259,14 @@
     "link": "https://www.bbc.com/portuguese/articles/cv2ddln03y80o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/10c4/live/afd181a0-fd75-11f1-bba7-8df62552dfa9.jpg",
     "publicar_em": "2026-12-25T08:00:00-03:00"
+  },
+  {
+    "quando": "2026-12-25 13:48:36",
+    "status": "OK",
+    "etapa": null,
+    "detalhe": "As mulheres que escolheram comprar imóveis com amigas e irmãs: 'Confiava mais nela do que no meu marido'",
+    "link": "https://www.bbc.com/portuguese/articles/cqy4j48jgy0yo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f55/live/5ddfeb20-fb4f-11f1-a65a-110f865d5ef2.jpg",
+    "publicar_em": "2026-12-26T08:00:00-03:00"
   }
 ]
