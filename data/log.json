@@ -1,14 +1,5 @@
 [
   {
-    "quando": "2026-12-02 04:12:34",
-    "status": "OK",
-    "etapa": null,
-    "detalhe": "A pesquisadora da USP que testa modelo pioneiro para prever rota de tempestades e ajudar Defesa Civil",
-    "link": "https://www.bbc.com/portuguese/articles/cve873054j5po?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c6d2/live/8981d6e0-eccb-11f1-9bde-a990e3a760d4.jpg",
-    "publicar_em": "2026-12-03T08:00:00-03:00"
-  },
-  {
     "quando": "2026-12-03 08:59:03",
     "status": "OK",
     "etapa": null,
@@ -268,5 +259,14 @@
     "link": "https://www.bbc.com/portuguese/articles/c674431nxee3o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd0c/live/1ea16310-038a-11f2-961e-b970dd85c568.jpg",
     "publicar_em": "2027-01-01T08:00:00-03:00"
+  },
+  {
+    "quando": "2027-01-01 14:40:32",
+    "status": "OK",
+    "etapa": null,
+    "detalhe": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+    "link": "https://www.bbc.com/portuguese/articles/cqy775d25yy6o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg",
+    "publicar_em": "2027-01-02T08:00:00-03:00"
   }
 ]

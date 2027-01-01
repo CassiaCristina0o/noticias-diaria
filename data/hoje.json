@@ -1,13 +1,5 @@
 [
   {
-    "publicar_em": "2026-12-30T08:00:00-03:00",
-    "buscada_em": "2026-12-29T14:29:56-03:00",
-    "titulo": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
-    "link": "https://www.bbc.com/portuguese/articles/c67881912d9eo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
-    "fonte": "BBC News Brasil"
-  },
-  {
     "publicar_em": "2026-12-31T08:00:00-03:00",
     "buscada_em": "2026-12-30T17:02:34-03:00",
     "titulo": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
@@ -21,6 +13,14 @@
     "titulo": "Por que gostamos tanto de resoluções de Ano Novo (e como fazer as suas passarem de janeiro)",
     "link": "https://www.bbc.com/portuguese/articles/c674431nxee3o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd0c/live/1ea16310-038a-11f2-961e-b970dd85c568.jpg",
+    "fonte": "BBC News Brasil"
+  },
+  {
+    "publicar_em": "2027-01-02T08:00:00-03:00",
+    "buscada_em": "2027-01-01T14:40:32-03:00",
+    "titulo": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+    "link": "https://www.bbc.com/portuguese/articles/cqy775d25yy6o?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg",
     "fonte": "BBC News Brasil"
   }
 ]
