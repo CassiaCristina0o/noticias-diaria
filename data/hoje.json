@@ -1,13 +1,5 @@
 [
   {
-    "publicar_em": "2026-12-31T08:00:00-03:00",
-    "buscada_em": "2026-12-30T17:02:34-03:00",
-    "titulo": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
-    "link": "https://www.bbc.com/portuguese/articles/ck200lveqq22o?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
-    "fonte": "BBC News Brasil"
-  },
-  {
     "publicar_em": "2027-01-01T08:00:00-03:00",
     "buscada_em": "2026-12-31T14:28:27-03:00",
     "titulo": "Por que gostamos tanto de resoluções de Ano Novo (e como fazer as suas passarem de janeiro)",
@@ -21,6 +13,14 @@
     "titulo": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
     "link": "https://www.bbc.com/portuguese/articles/cqy775d25yy6o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg",
+    "fonte": "BBC News Brasil"
+  },
+  {
+    "publicar_em": "2027-01-03T08:00:00-03:00",
+    "buscada_em": "2027-01-02T13:31:45-03:00",
+    "titulo": "O que o cão dado ao papa Leão 14 revela sobre a relação do Vaticano com animais de estimação",
+    "link": "https://www.bbc.com/portuguese/articles/cxp88v3pj4zjo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bdd7/live/46c96a70-0495-11f2-857b-116d6e26972c.jpg",
     "fonte": "BBC News Brasil"
   }
 ]

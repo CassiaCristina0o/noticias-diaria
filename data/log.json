@@ -1,14 +1,5 @@
 [
   {
-    "quando": "2026-12-03 08:59:03",
-    "status": "OK",
-    "etapa": null,
-    "detalhe": "Por que cientistas estão mudando a forma como medimos o tempo — e querem redefinir o segundo",
-    "link": "https://www.bbc.com/portuguese/articles/cw3dg10er42lo?at_medium=RSS&at_campaign=rss",
-    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe96/live/74d0a900-e8c1-11f1-ac76-db9e97f93d67.jpg",
-    "publicar_em": "2026-12-04T08:00:00-03:00"
-  },
-  {
     "quando": "2026-12-04 15:17:58",
     "status": "OK",
     "etapa": null,
@@ -268,5 +259,14 @@
     "link": "https://www.bbc.com/portuguese/articles/cqy775d25yy6o?at_medium=RSS&at_campaign=rss",
     "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e723/live/6b5bc150-03c6-11f2-857b-116d6e26972c.jpg",
     "publicar_em": "2027-01-02T08:00:00-03:00"
+  },
+  {
+    "quando": "2027-01-02 13:31:45",
+    "status": "OK",
+    "etapa": null,
+    "detalhe": "O que o cão dado ao papa Leão 14 revela sobre a relação do Vaticano com animais de estimação",
+    "link": "https://www.bbc.com/portuguese/articles/cxp88v3pj4zjo?at_medium=RSS&at_campaign=rss",
+    "imagem": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bdd7/live/46c96a70-0495-11f2-857b-116d6e26972c.jpg",
+    "publicar_em": "2027-01-03T08:00:00-03:00"
   }
 ]
